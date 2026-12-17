@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 Vcents
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+EXCEPTIONS - NOT COVERED BY THE MIT LICENSE
+
+1. Vcents brand assets. The Vcents logo, avatar and receipt design
+   (assets/brand/vcent-logo.png, assets/brand/vcents-avatar.png,
+   assets/receipt/receipt-base.png), and the Vcents name, logo and avatar as
+   they appear in the example images and in the WhatsApp screenshots in
+   reference/whatsapp/, are (c) Vcents. All rights reserved. They are included
+   so the kit can make Vcents reels; they are not licensed for other uses
+   without permission from Vcents.
+
+2. Fonts. The bundled fonts keep their own licences:
+   - SIL Open Font License 1.1: Bakbak One, Caveat, Geist, Geist Mono, Inter,
+     JetBrains Mono, Roboto. See assets/fonts/OFL.txt.
+   - Apache License 2.0: Permanent Marker. See assets/fonts/LICENSE-Apache-2.0.txt.
+
+3. Third-party content. WhatsApp and its user interface, shown in
+   reference/whatsapp/, belong to their respective owners.

@@ -1,0 +1,22 @@
+# secrets
+.env
+
+# generated media and build artefacts
+build/
+out/
+projects/
+**/build/
+**/out/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store

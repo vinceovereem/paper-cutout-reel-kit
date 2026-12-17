@@ -1,0 +1,256 @@
+{
+  "duration": 43.3,
+  "end_card_start": 39.45,
+  "vo_words": "build/vo/vo_words.json",
+  "vo_offset": 0.15,
+  "display_map": [
+    [
+      [
+        "vsense"
+      ],
+      "Vcents"
+    ],
+    [
+      [
+        "nine",
+        "-year",
+        "-old"
+      ],
+      "nine-year-old"
+    ],
+    [
+      [
+        "susie"
+      ],
+      "Suzy"
+    ],
+    [
+      [
+        "susies"
+      ],
+      "Suzy's"
+    ],
+    [
+      [
+        "learned"
+      ],
+      "learned"
+    ]
+  ],
+  "caption_max_words": 3,
+  "caption_max_chars": 16,
+  "label": {
+    "text": "Meet Suzy",
+    "sub": "Private tutor · maths &amp; English",
+    "start": 0.15,
+    "end": 4.55
+  },
+  "notifications": {
+    "start": 4.75,
+    "end": 11.45,
+    "top": 915,
+    "spacing": 136,
+    "items": [
+      {
+        "t": 7.3,
+        "icon": "booking",
+        "app": "BOOKING APP",
+        "title": "New lesson booked",
+        "body": "Maths · today 4:00 pm"
+      },
+      {
+        "t": 7.65,
+        "icon": "booking",
+        "app": "BOOKING APP",
+        "title": "New lesson booked",
+        "body": "Online English · today 6:00 pm"
+      },
+      {
+        "t": 8,
+        "icon": "whatsapp",
+        "app": "WHATSAPP",
+        "title": "Sarah (Grace's mum)",
+        "body": "Can Grace do 5pm today? 🙏"
+      },
+      {
+        "t": 8.4,
+        "icon": "whatsapp",
+        "app": "WHATSAPP",
+        "title": "Tom (Oliver's dad)",
+        "body": "Dinosaur phase continues 🦖 See you at 4!"
+      },
+      {
+        "t": 8.8,
+        "icon": "whatsapp",
+        "app": "WHATSAPP",
+        "title": "Priya (Mia's mum)",
+        "body": "Mia loved it! Same again next week? 😊"
+      },
+      {
+        "t": 10.5,
+        "icon": "whatsapp",
+        "app": "WHATSAPP",
+        "title": "Rachel",
+        "body": "same time Thursday?"
+      }
+    ]
+  },
+  "chips": [
+    {
+      "a": 11.45,
+      "b": 12.5,
+      "time": "4:00 PM",
+      "label": "Fractions"
+    },
+    {
+      "a": 12.5,
+      "b": 13.75,
+      "time": "5:00 PM",
+      "label": "Spelling"
+    },
+    {
+      "a": 13.75,
+      "b": 15.2,
+      "time": "6:00 PM",
+      "label": "Online lesson"
+    },
+    {
+      "a": 15.2,
+      "b": 15.625,
+      "time": "6:20 PM"
+    },
+    {
+      "a": 15.625,
+      "b": 16.05,
+      "time": "6:35 PM"
+    },
+    {
+      "a": 16.05,
+      "b": 16.475,
+      "time": "6:50 PM"
+    },
+    {
+      "a": 16.475,
+      "b": 16.9,
+      "time": "7:00 PM"
+    }
+  ],
+  "notes": [
+    {
+      "t": 21.3,
+      "text": "Who's paid??",
+      "rot": -5,
+      "x": 640,
+      "y": 300
+    },
+    {
+      "t": 21.75,
+      "text": "Oliver £35?",
+      "rot": 4,
+      "x": 700,
+      "y": 470
+    },
+    {
+      "t": 22.25,
+      "text": "Grace owes… £40?",
+      "rot": -3,
+      "x": 600,
+      "y": 640
+    }
+  ],
+  "notes_end": 23.5,
+  "chat": {
+    "start": 23.5,
+    "end": 34.85,
+    "clock": "19:40",
+    "hide": [
+      31.45,
+      32.95
+    ],
+    "phone": {
+      "zoom": 1.85,
+      "x": 164,
+      "y": 430,
+      "h": 704
+    },
+    "typing": [
+      24.5,
+      25.95
+    ],
+    "receipt": "build/receipt/receipt-tom.png",
+    "rows": [
+      {
+        "kind": "out",
+        "t": 24,
+        "text": "What's my day? 📚"
+      },
+      {
+        "kind": "in",
+        "t": 26,
+        "text": "📅 <b>Your day, Thu 17 Dec</b><br>5 lessons · £175<br><br>✅ <b>Already paid:</b><br>Mia £35 · Leo £35 · Ava £30<br><br>💷 <b>To charge:</b><br>Oliver £35 (Tom) · Grace £40 (Sarah)<br><br>Shall I send their pay links?",
+        "buttons": [
+          "Send pay links"
+        ],
+        "id": "sumb",
+        "style": "max-width:310px"
+      },
+      {
+        "kind": "out",
+        "t": 29.65,
+        "text": "Send pay links"
+      },
+      {
+        "kind": "in",
+        "t": 30.35,
+        "text": "✅ Pay links sent to Tom and Sarah."
+      },
+      {
+        "kind": "in",
+        "t": 33,
+        "text": "💷 <b>Tom paid £35</b> for Oliver's lesson.<br>From his banking app, straight into your account.",
+        "time": "19:42"
+      },
+      {
+        "kind": "receipt",
+        "t": 33.55,
+        "time": "19:42"
+      }
+    ],
+    "presses": [
+      {
+        "id": "sumb",
+        "t": 29.25
+      }
+    ]
+  },
+  "customer_cards": {
+    "wa": {
+      "t": 31.55,
+      "title": "Suzy Clarke Tutoring",
+      "body": "Hi Tom! Oliver's maths lesson today: <b>£35</b>. Pay from your banking app 👇",
+      "link": "🔗 Pay £35"
+    },
+    "bank": {
+      "t": 32,
+      "title": "Pay Suzy Clarke Tutoring",
+      "amount": "£35.00",
+      "sub": "Maths lesson · Oliver",
+      "confirm_at": 32.4,
+      "paid_at": 32.55
+    }
+  },
+  "end_card": {
+    "headline": "Vcents on WhatsApp.",
+    "cta": "Try it now for free",
+    "url": "v-cents.com"
+  },
+  "mix": {
+    "vo": "build/vo/vo.wav",
+    "extra_recv": [
+      31.55
+    ],
+    "extra_dings": [
+      32.55
+    ]
+  }
+}

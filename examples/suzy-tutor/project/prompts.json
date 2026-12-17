@@ -1,0 +1,105 @@
+{
+  "_note": "Scene prompts are reconstructed (see prompts/suzy-tutor-example.md). style_refs paths are relative to this project folder.",
+  "style_refs": [
+    "../../assets/style/bob-style.jpg"
+  ],
+  "image_model": "gemini-3-pro-image",
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "images": [
+    {
+      "name": "s1_b",
+      "anchor": true,
+      "refs": [
+        "style"
+      ],
+      "prompt": "Handmade paper-cutout scene: Suzy, a UK private tutor in her thirties, with long wavy brown hair, round glasses, a mustard cardigan over a cream top, sitting at a wooden kitchen table and helping a small boy in a green paper dinosaur hat with his maths worksheet, both smiling. Bright morning light through a window, plants, books and a fruit bowl on the table. Medium shot, faces in the middle third. Art style: exactly the same handmade layered cut-paper storybook diorama style as the reference images. Every element is cut from thick matte coloured card and stacked in visible layers with soft drop shadows between them. Visible paper grain and fibre texture, slightly rough hand-cut edges, warm cosy light, a palette of cream, warm wood, mustard, forest green and soft emerald. No text, no letters, no numbers, no logos, no watermark anywhere (any screens or papers are blank or show simple shapes only). Vertical 9:16; the scene fills the whole frame edge to edge with no border or empty margins."
+    },
+    {
+      "name": "s2_morning",
+      "refs": [
+        "anchor",
+        "style"
+      ],
+      "prompt": "Suzy is the same character as the woman in the first reference image: same face, round glasses, long wavy brown hair, mustard cardigan, same cut-paper style. Suzy stands by a kitchen window in warm morning light, holding her phone in one hand and looking at it with a smile, lifting a mug of tea with the other hand. Plain wall and window around and below her. Medium shot. Art style: exactly the same handmade layered cut-paper storybook diorama style as the reference images. Every element is cut from thick matte coloured card and stacked in visible layers with soft drop shadows between them. Visible paper grain and fibre texture, slightly rough hand-cut edges, warm cosy light, a palette of cream, warm wood, mustard, forest green and soft emerald. No text, no letters, no numbers, no logos, no watermark anywhere (any screens or papers are blank or show simple shapes only). Vertical 9:16; the scene fills the whole frame edge to edge with no border or empty margins."
+    },
+    {
+      "name": "s3_fractions",
+      "refs": [
+        "anchor",
+        "style"
+      ],
+      "prompt": "Suzy is the same character as the woman in the first reference image: same face, round glasses, long wavy brown hair, mustard cardigan, same cut-paper style. Suzy stands at a kitchen table teaching fractions to a little girl with her hair in buns, pointing at shapes on a worksheet. Bookshelves and a window behind. Art style: exactly the same handmade layered cut-paper storybook diorama style as the reference images. Every element is cut from thick matte coloured card and stacked in visible layers with soft drop shadows between them. Visible paper grain and fibre texture, slightly rough hand-cut edges, warm cosy light, a palette of cream, warm wood, mustard, forest green and soft emerald. No text, no letters, no numbers, no logos, no watermark anywhere (any screens or papers are blank or show simple shapes only). Vertical 9:16; the scene fills the whole frame edge to edge with no border or empty margins."
+    },
+    {
+      "name": "s4_online",
+      "refs": [
+        "anchor",
+        "style"
+      ],
+      "prompt": "Suzy is the same character as the woman in the first reference image: same face, round glasses, long wavy brown hair, mustard cardigan, same cut-paper style. Suzy sits at a desk in a cosy study, teaching an online lesson on a laptop whose screen is a blank glowing rectangle, smiling and gesturing. Bookshelves behind. Art style: exactly the same handmade layered cut-paper storybook diorama style as the reference images. Every element is cut from thick matte coloured card and stacked in visible layers with soft drop shadows between them. Visible paper grain and fibre texture, slightly rough hand-cut edges, warm cosy light, a palette of cream, warm wood, mustard, forest green and soft emerald. No text, no letters, no numbers, no logos, no watermark anywhere (any screens or papers are blank or show simple shapes only). Vertical 9:16; the scene fills the whole frame edge to edge with no border or empty margins."
+    },
+    {
+      "name": "s5_evening",
+      "refs": [
+        "anchor",
+        "style"
+      ],
+      "prompt": "Suzy is the same character as the woman in the first reference image: same face, round glasses, long wavy brown hair, mustard cardigan, same cut-paper style. Evening: Suzy sits slumped and exhausted on a sofa in a living room, eyes closed, papers and notebooks spread over the coffee table, her phone lying on the table, warm lamp light and a dark rainy window behind. Calm wall space to the right. Art style: exactly the same handmade layered cut-paper storybook diorama style as the reference images. Every element is cut from thick matte coloured card and stacked in visible layers with soft drop shadows between them. Visible paper grain and fibre texture, slightly rough hand-cut edges, warm cosy light, a palette of cream, warm wood, mustard, forest green and soft emerald. No text, no letters, no numbers, no logos, no watermark anywhere (any screens or papers are blank or show simple shapes only). Vertical 9:16; the scene fills the whole frame edge to edge with no border or empty margins."
+    },
+    {
+      "name": "s6_parent",
+      "refs": [
+        "style"
+      ],
+      "prompt": "A dad in his thirties with short blond hair and a navy jumper stands at home holding his phone and smiling, while his young son does homework at the kitchen table behind him, warm evening light. Medium shot, face in the middle third, calm space above his head. Art style: exactly the same handmade layered cut-paper storybook diorama style as the reference images. Every element is cut from thick matte coloured card and stacked in visible layers with soft drop shadows between them. Visible paper grain and fibre texture, slightly rough hand-cut edges, warm cosy light, a palette of cream, warm wood, mustard, forest green and soft emerald. No text, no letters, no numbers, no logos, no watermark anywhere (any screens or papers are blank or show simple shapes only). Vertical 9:16; the scene fills the whole frame edge to edge with no border or empty margins."
+    },
+    {
+      "name": "s7_relax",
+      "refs": [
+        "anchor",
+        "style"
+      ],
+      "prompt": "Suzy is the same character as the woman in the first reference image: same face, round glasses, long wavy brown hair, mustard cardigan, same cut-paper style. Evening: Suzy relaxes on the sofa with her partner, feet up, a cup of tea, a bowl of popcorn and a fluffy cat, fairy lights and a Christmas tree, both smiling. Art style: exactly the same handmade layered cut-paper storybook diorama style as the reference images. Every element is cut from thick matte coloured card and stacked in visible layers with soft drop shadows between them. Visible paper grain and fibre texture, slightly rough hand-cut edges, warm cosy light, a palette of cream, warm wood, mustard, forest green and soft emerald. No text, no letters, no numbers, no logos, no watermark anywhere (any screens or papers are blank or show simple shapes only). Vertical 9:16; the scene fills the whole frame edge to edge with no border or empty margins."
+    }
+  ],
+  "video_model": "",
+  "_video_model_note": "The Suzy clips were made with kling-2.5-turbo (image-to-video). Set the image-to-video model id available on your account.",
+  "video_params": {
+    "duration_secs": 5
+  },
+  "negative_prompt": "morphing faces, extra limbs, distorted hands, text, letters, logos, photorealism, camera shake, zoom",
+  "videos": [
+    {
+      "name": "s1_b",
+      "source": "s1_b",
+      "prompt": "Handmade paper-cutout stop-motion animation. Suzy points at the worksheet and the boy in the dinosaur hat nods and laughs. Small, slightly jerky stop-motion movements, paper layers shifting gently, soft shadows. Static camera."
+    },
+    {
+      "name": "s2_morning",
+      "source": "s2_morning",
+      "prompt": "Handmade paper-cutout stop-motion animation. Suzy glances at her phone, smiles, then lifts her mug and takes a sip. Small, slightly jerky stop-motion movements, paper layers shifting gently, soft shadows. Static camera."
+    },
+    {
+      "name": "s3_fractions",
+      "source": "s3_fractions",
+      "prompt": "Handmade paper-cutout stop-motion animation. Suzy points at the shapes and the girl looks up at her. Small, slightly jerky stop-motion movements, paper layers shifting gently, soft shadows. Static camera."
+    },
+    {
+      "name": "s5_evening",
+      "source": "s5_evening",
+      "prompt": "Handmade paper-cutout stop-motion animation. Suzy sighs and rubs her forehead. Small, slightly jerky stop-motion movements, paper layers shifting gently, soft shadows. Static camera."
+    },
+    {
+      "name": "s7_relax",
+      "source": "s7_relax",
+      "prompt": "Handmade paper-cutout stop-motion animation. Suzy and her partner laugh and clink their mugs. Small, slightly jerky stop-motion movements, paper layers shifting gently, soft shadows. Static camera."
+    }
+  ],
+  "voice": {
+    "voice_name": "Archer - Conversational",
+    "voice_id": "Fahco4VZzobUeiPqni1S",
+    "model_id": "eleven_v4"
+  },
+  "tts_text": "This is Suzy. She can explain long division to a nine-year-old who'd rather be a dinosaur. By eight, the bookings are rolling in. Two apps, three parents on WhatsApp, and one who just wrote: same time Thursday? Fractions at four. Spelling at five. An online lesson at six. And another, and another. By seven, Suzy's brain is fried. And then comes the lesson nobody teaches: who's paid, and who owes what? So Suzy sends Vee-cents one message on WhatsApp. Vee-cents tells her who to charge, how much, and who's already paid. A few taps, and the pay links are out. The parents pay from their banking app, and the receipt lands right in the chat. And Suzy? Feet up, a cup of tea, and the money's coming in. Lesson learned. Vee-cents on WhatsApp. Try it now for free."
+}

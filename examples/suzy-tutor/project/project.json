@@ -1,0 +1,17 @@
+{
+  "name": "suzy-tutor-paper-cutout",
+  "character": "Suzy",
+  "trade": "private tutor",
+  "duration": 43.3,
+  "fps": 30,
+  "build_dir": "build",
+  "out_dir": "out",
+  "cover": {
+    "image": "img/s1_b.png",
+    "line1": "One day in",
+    "highlight": "Suzy's",
+    "line3": "life",
+    "badge": "Tutor · paid on WhatsApp",
+    "position": "center 40%"
+  }
+}

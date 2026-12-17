@@ -1,0 +1,190 @@
+{
+  "duration": 43.3,
+  "images": {
+    "s1_a": "img/s1_a.png",
+    "s1_b": "img/s1_b.png",
+    "s4_online": "img/s4_online.png",
+    "s6_parent": "img/s6_parent.png"
+  },
+  "clips": {
+    "s1_b": "vid/s1_b.mp4",
+    "s2_morning": "vid/s2_morning.mp4",
+    "s3_fractions": "vid/s3_fractions.mp4",
+    "s5_evening": "vid/s5_evening.mp4",
+    "s7_relax": "vid/s7_relax.mp4"
+  },
+  "clip_fps": {},
+  "segments": [
+    {
+      "start": 0,
+      "end": 4.75,
+      "type": "clip",
+      "src": "s1_b",
+      "zoom": [
+        1,
+        1.03
+      ]
+    },
+    {
+      "start": 4.75,
+      "end": 11.45,
+      "type": "clip",
+      "src": "s2_morning",
+      "use_until": 5,
+      "hold_zoom": [
+        1,
+        1.04
+      ],
+      "hold_at": 4.9,
+      "hold_stepped": true
+    },
+    {
+      "start": 11.45,
+      "end": 12.5,
+      "type": "clip",
+      "src": "s3_fractions",
+      "offset": 0.5,
+      "zoom": 1.16,
+      "anchor": [
+        0.85,
+        0
+      ]
+    },
+    {
+      "start": 12.5,
+      "end": 13.75,
+      "type": "still",
+      "src": "s1_a",
+      "zoom": [
+        1.06,
+        1.1
+      ],
+      "anchor": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "start": 13.75,
+      "end": 15.2,
+      "type": "still",
+      "src": "s4_online",
+      "zoom": [
+        1.04,
+        1.08
+      ],
+      "anchor": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "start": 15.2,
+      "end": 16.9,
+      "type": "flick",
+      "every": 0.425,
+      "items": [
+        {
+          "clip": "s3_fractions",
+          "at": 2.6,
+          "zoom": 1.16,
+          "anchor": [
+            0.85,
+            0
+          ]
+        },
+        {
+          "image": "s1_b",
+          "zoom": 1.08,
+          "anchor": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "image": "s4_online",
+          "zoom": 1.08,
+          "anchor": [
+            0.5,
+            0.4
+          ]
+        },
+        {
+          "clip": "s3_fractions",
+          "at": 3.6,
+          "zoom": 1.22,
+          "anchor": [
+            0.85,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "start": 16.9,
+      "end": 23.5,
+      "type": "clip",
+      "src": "s5_evening",
+      "use_until": 3.4,
+      "zoom": 1.02,
+      "hold_zoom": [
+        1.02,
+        1.06
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "hold_at": 3.4,
+      "hold_anchor": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "start": 23.5,
+      "end": 31.45,
+      "type": "blur",
+      "src": "s5_evening",
+      "at": 3.4,
+      "zoom": 1.08
+    },
+    {
+      "start": 31.45,
+      "end": 32.95,
+      "type": "still",
+      "src": "s6_parent",
+      "zoom": [
+        1.03,
+        1.08
+      ],
+      "anchor": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "start": 32.95,
+      "end": 34.85,
+      "type": "blur",
+      "src": "s5_evening",
+      "at": 3.4,
+      "zoom": 1.08
+    },
+    {
+      "start": 34.85,
+      "end": 39.45,
+      "type": "clip",
+      "src": "s7_relax",
+      "zoom": [
+        1.02,
+        1.05
+      ]
+    },
+    {
+      "start": 39.45,
+      "end": 43.3,
+      "type": "endcard"
+    }
+  ]
+}

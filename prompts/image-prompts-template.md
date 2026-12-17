@@ -1,6 +1,9 @@
 # Image prompt template
 
-Model used: ElevenLabs `gemini-3-pro-image` (Nano Banana Pro), 9:16, 2K, with reference images.
+Paste these prompts into any image tool (ChatGPT, Midjourney, Gemini, Flux, Ideogram, OpenAI, ElevenLabs).
+Append `style-block.md` to every one. Save each result as `img/<file name>.png`, vertical 9:16.
+
+The original Suzy stills used ElevenLabs `gemini-3-pro-image` (Nano Banana Pro), 9:16, 2K, with reference images.
 About 1,218 ElevenLabs credits per image (Dec 2026). Generate 2 variants of the anchor and keep the better one.
 
 Fill in the placeholders, then append the style block from `style-block.md` to every prompt.

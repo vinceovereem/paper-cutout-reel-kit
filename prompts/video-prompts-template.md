@@ -1,5 +1,9 @@
 # Image-to-video prompt template
 
+Paste this into any image-to-video tool (Kling, Runway, Pika, Sora, Veo, CapCut, ElevenLabs).
+Use the chosen still as the start frame. Save `vid/<name>.mp4`, vertical 9:16, about 5 seconds.
+Audio is ignored by the build.
+
 Used for 2-5 key shots only (hook, bookings/morning, one job, evening slump, relaxed ending).
 Original settings: ElevenLabs `kling-2.5-turbo`, image-to-video, 5 s, 9:16, with the negative prompt below.
 Output was 1072x1928 at 24 fps. About 1,060 ElevenLabs credits per clip (Dec 2026).

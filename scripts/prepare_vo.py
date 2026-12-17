@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
-"""Tighten and speed up a narration take, keeping word timestamps in sync.
+"""Tighten and speed up a narration take, then align words locally.
 
   python scripts/prepare_vo.py <project> <take.mp3> [--name vo]
+  python scripts/prepare_vo.py <project> <take.wav> --name vo --no-align
 
 Steps (the settings used for the approved tutor reel):
   1. pauses longer than 0.45 s are shortened to 0.38 s (leading silence kept to 0.05 s,
      trailing silence to 0.25 s), with 8 ms fades at each join;
   2. the result is sped up 1.08x with ffmpeg atempo;
-  3. faster-whisper aligns the words on the final file.
-Writes <build>/vo/<name>.wav (48 kHz mono) and <build>/vo/<name>_words.json.
+  3. faster-whisper aligns the words on the final file, unless --no-align is set.
+Writes <build>/vo/<name>.wav (48 kHz mono) and, without --no-align, <build>/vo/<name>_words.json.
+
+Alignment is local. It does not call ElevenLabs. --no-align writes the wav only; then run
+  python scripts/align_words.py <build/vo/vo.wav> <build/vo/vo_words.json>
+or pass --words / --even-text to align_words.py if faster-whisper is not installed.
+The take may be WAV or MP3 from any TTS, or a recording of your own voice.
 Listen to the result and read the printed transcript: pick the best take before going on.
 """
 import argparse
@@ -19,8 +25,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import SR, build_dir, decode, project_dir, rel, save_json, write_wav  # noqa: E402
-from align_words import transcribe  # noqa: E402
+from common import SR, build_dir, decode, project_dir, rel, write_wav  # noqa: E402
 
 
 def tighten(x, max_gap=0.45, keep=0.38, thresh_db=-46):
@@ -77,6 +82,8 @@ def main():
     ap.add_argument("--keep", type=float, default=0.38)
     ap.add_argument("--speed", type=float, default=1.08)
     ap.add_argument("--model", default=None)
+    ap.add_argument("--no-align", action="store_true",
+                    help="do not run faster-whisper. Align afterwards with align_words.py")
     a = ap.parse_args()
     pdir = project_dir(a.project)
     bdir = build_dir(pdir)
@@ -91,10 +98,16 @@ def main():
                     "-ar", str(SR), "-ac", "1", str(out)], check=True)
     print(f"{len(x)/SR:.2f}s -> tightened {len(y)/SR:.2f}s ({n} pauses cut) -> x{a.speed}: "
           f"{len(decode(out))/SR:.2f}s")
-    W = transcribe(out, a.model) if a.model else transcribe(out)
-    save_json(vod / f"{a.name}_words.json", W, indent=0)
-    print(" ".join(w["w"] for w in W))
     print("wrote", out)
+    if a.no_align:
+        words = vod / f"{a.name}_words.json"
+        print("skipped alignment (no Whisper, no API key).")
+        print(f"  python scripts/align_words.py {out} {words}")
+        print(f"  python scripts/align_words.py {out} {words} --words vo/words.json")
+        return
+    from align_words import transcribe, write_words  # noqa: E402
+    W = transcribe(out, a.model) if a.model else transcribe(out)
+    write_words(vod / f"{a.name}_words.json", W)
 
 
 if __name__ == "__main__":

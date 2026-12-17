@@ -1,7 +1,9 @@
 # Narration script template ("One day in <NAME>'s life")
 
-About 140 words, about 42 s after tightening pauses and speeding up 1.08x. Narrator used: ElevenLabs
-"Archer - Conversational" (British male), model `eleven_v4`. Write the brand as **Vee-cents** in the
+About 140 words, about 42 s after tightening pauses and speeding up 1.08x. Paste this script into any
+TTS, or record it yourself (WAV or MP3, speech only, saved as `vo/take.wav`). The Suzy reel used
+ElevenLabs "Archer - Conversational" (British male), model `eleven_v4`. OpenAI TTS in this kit
+defaults to voice `onyx` and model `gpt-4o-mini-tts`. Write the brand as **Vee-cents** in the
 text sent to TTS so it is pronounced correctly; captions and on-screen text still say "Vcents".
 
 Replace <NAME>, <HE/SHE>, <HIM/HER>, <HIS/HER> and the trade-specific lines.
